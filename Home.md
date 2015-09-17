@@ -10,7 +10,7 @@ Jordan Goulet, 04 5111 2937, Github: jordang1995, jordang1995@hotmail.com
 # What preferred methods of communication has your team decided on?
 (You must have a plan for communicating regularly and effectively.)
 
-Facebook, eamil, phone
+Facebook, email, phone
 
 # What are your meeting arrangements?
 (When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)
