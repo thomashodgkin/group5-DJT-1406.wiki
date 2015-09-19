@@ -7,5 +7,5 @@ As of right now it's just a rotation of four images that change every 5 seconds.
 
 I will try to upload it to GitHub tonight when it looks a bit more finished so you guys can see how it looks and tell me what you think so I can start shaping it towards our goal for the BRO website. It'll be very easy to implement the code in our website later on anyway.
 
--Jordan
+Jordan
 ------------------------------------------------------------------------------------------------------------------
