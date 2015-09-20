@@ -14,7 +14,7 @@ I will try to upload it to GitHub tonight when it looks a bit more finished so y
 
 ### 09/20/2015 - 10:47 am
 
-Slide Show version 1.0.0 is done and uploaded to GitHub.
+Slide Show version **1.0.0** is done and uploaded to GitHub.
 
 I would appreciate it if you guys took a look at it and tell me what you think. Don't mind the aesthetic, only the utility matter right now.
 
@@ -24,7 +24,7 @@ You guys are free to use and modify the code as the building ground for the webs
 
 I'll start working on the code for the floating nav bar and the closing of the Slide Show now.
 
-Also I'm not too sure why 0.0.1 didn't upload yesterday and did just now with 1.0.0. It's makes things a bit confusing. Make sure you read 1.0.0, not 0.0.1.
+Also I'm not too sure why 0.0.1 didn't upload yesterday and did just now with 1.0.0. It's makes things a bit confusing. Make sure you read **1.0.0**, not 0.0.1.
 
 -Jordan
 
